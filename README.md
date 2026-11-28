@@ -1,5 +1,8 @@
 # bach-sharp-stepA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614715.svg)](https://doi.org/10.5281/zenodo.24614715)
+
+
 Bach's sharp constant 2/log²3 for generating (ℤ/m)ˣ by small units, proved in Lean 4 under GRH for every modulus **m ≥ 16,699,000,000,000** (about 2^43.925), lowering the previous threshold 5·2^49 (about 2^49.32).
 
 ## The question
