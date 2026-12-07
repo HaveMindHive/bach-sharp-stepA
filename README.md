@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindMedia/rh-lean/bach-sharp-stepA](https://github.com/HaveMindMedia/rh-lean/tree/main/bach-sharp-stepA), with its full history. This copy is archived and read-only.
+
 # bach-sharp-stepA
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614715.svg)](https://doi.org/10.5281/zenodo.24614715)
